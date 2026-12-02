@@ -1,0 +1,10 @@
+name="ARHAM QURESHI RAFAN"
+age=21
+Grade="A+"
+Height= 4.11021
+print(f"His name is {name}.His age is {age} and grade {Grade}.His height {Height:.3} feet")
+print(f"His name is {name}.His age is {age} and grade {Grade}.His height {Height:.3f} feet")
+
+# only .3 gives total 3 digit. but .3f give 3 digit after decimal
+d=33.88887546
+print(f"The amount is {d:.2%} all")
